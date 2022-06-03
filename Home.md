@@ -44,8 +44,8 @@ Utilizing a Raspberry Pi 4 this project takes in local environment sensory  data
 * From the main repository download the python script and set it to load on Raspberry Pi startup. 
 * The jsonGPIO.php file will also need to be copied to the Raspberry Pi as well into the /var/www/html folder after setting up your Raspberry Pi as a web-server and changing your Pi's IP address to a hosted website name through a DNS service. (I used No-IP for this project).
 * Directions to set the script to start with the Raspberry Pi can be found [here](https://raspberrypi-guide.github.io/programming/run-script-on-boot)
-* Setup Raspberry Pi as a web-server. Instructions can be found [here] (https://pimylifeup.com/raspberry-pi-web-server/)
-* Setup No-IP for Dyanamic Name Services [here] (https://raspberrytips.com/install-no-ip-raspberry-pi/) 
+* Setup Raspberry Pi as a web-server. Instructions can be found [here](https://pimylifeup.com/raspberry-pi-web-server/)
+* Setup No-IP for Dyanamic Name Services [here](https://raspberrytips.com/install-no-ip-raspberry-pi/) 
 * The other PHP files can be ran from the same website directly from the Raspberry Pi if wanted with minimal code changes, or even ran as a localhost if you do not need external access to your weather station/watering program.
 
 ### Executing program
@@ -80,4 +80,4 @@ Stephan Moncavage
 
 ## License
 
-This project is licensed under the [GPLv3](https://www.gnu.org/licenses/gpl-3.0.txt) License - see the LICENSE.md file for details
+* This project is licensed under the [GPLv3](https://www.gnu.org/licenses/gpl-3.0.txt) License - see the LICENSE.md file for details
