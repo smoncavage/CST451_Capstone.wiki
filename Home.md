@@ -54,16 +54,6 @@ Utilizing a Raspberry Pi 4 this project takes in local environment sensory  data
 * On Raspberry Pi run python3 combined_sensors.py after changing the database configuration 
 * Copy the PHP code and composer.json files to a Hosting server and publish the website.
 
-code blocks for commands
-```
-
-## Help
-
-Any advise for common problems or issues.
-```
-command to run if program contains helper info
-```
-
 ## Authors
 
 ### To become a contributor please contact Stephan on GitHub utilizing the link below.
